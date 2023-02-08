@@ -1,4 +1,14 @@
-# ## 3 D MODEL
+## CIRCUIT DIAGRAM (FULL CIRCUIT OF THE PROJECT):
+
+![Screenshot 2023-02-08 215226](https://user-images.githubusercontent.com/120376030/217590624-587bb40b-94da-4443-b9c1-c543494409a2.png)
+
+
+
+
+
+
+
+### 3 D MODEL
 
 # MODEL 1:
 
