@@ -1,1 +1,20 @@
-# 
+# ## 3 D MODEL
+
+# MODEL 1:
+
+![WhatsApp Image 2023-02-08 at 6 02 43 PM](https://user-images.githubusercontent.com/120376030/217585222-b8404338-0d1d-4eab-ac7b-d84b372afc40.jpeg)
+
+
+# MODEL 2:
+
+![WhatsApp Image 2023-02-08 at 6 03 20 PM](https://user-images.githubusercontent.com/120376030/217585505-d9de07cd-f2b8-47a0-8c9f-c45e76c9aa3a.jpeg)
+
+
+# MODEL 3:
+
+![WhatsApp Image 2023-02-08 at 6 04 00 PM](https://user-images.githubusercontent.com/120376030/217585615-f46c16ee-a816-49fc-b0cf-5c1c4fee04c0.jpeg)
+
+
+# MODEL 4:
+
+![WhatsApp Image 2023-02-08 at 6 05 42 PM](https://user-images.githubusercontent.com/120376030/217585749-7c3da82d-092e-4b6d-97a9-da6ba8362af3.jpeg)
