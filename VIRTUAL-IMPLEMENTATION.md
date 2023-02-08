@@ -2,13 +2,19 @@
 
 ![Screenshot 2023-02-08 215226](https://user-images.githubusercontent.com/120376030/217590624-587bb40b-94da-4443-b9c1-c543494409a2.png)
 
+## CIRCUIT DIAGRAM (ULTRASONIC SENSOR):
+
+![Screenshot 2023-02-08 231558](https://user-images.githubusercontent.com/120376030/217610566-a003346c-9b23-4f1b-b4f3-6a7b4f4b12dd.jpg)
+
+## CIRCUIT DIAGRAM (TO RUN THE SERVO MOTOR):
+
+![Screenshot 2023-02-08 233805](https://user-images.githubusercontent.com/120376030/217615709-d47f5729-8922-4ac4-b65a-f5d5fc64053d.jpg)
 
 
 
 
+### 3D MODEL
 
-
-### 3 D MODEL
 
 # MODEL 1:
 
@@ -36,6 +42,19 @@ UPPER BODY:
 
 ![Screenshot 2023-02-08 215902](https://user-images.githubusercontent.com/120376030/217591575-cd0a041f-744d-4a80-8580-e986c679fae7.jpg)
 
+## 3D MODEL OF A GEAR (PINION):
+
+![Screenshot 2023-02-08 234834](https://user-images.githubusercontent.com/120376030/217617719-132fa8c2-4e4f-45a0-807d-c5a72081f6b3.jpg)
+
+
+## 3D MODEL OF RACK:
+
+![Screenshot 2023-02-08 235609](https://user-images.githubusercontent.com/120376030/217619449-fe2384c5-0bb2-4b03-ad74-737e7308fdde.jpg)
+
+
+## 3D MODEL OF RACK AND PINION:
+
+![Screenshot 2023-02-08 235203](https://user-images.githubusercontent.com/120376030/217618423-75303ad9-0914-4645-ba67-4a7c8c523618.jpg)
 
 
 
