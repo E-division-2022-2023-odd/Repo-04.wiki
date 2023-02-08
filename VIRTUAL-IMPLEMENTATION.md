@@ -28,3 +28,11 @@
 # MODEL 4:
 
 ![WhatsApp Image 2023-02-08 at 6 05 42 PM](https://user-images.githubusercontent.com/120376030/217585749-7c3da82d-092e-4b6d-97a9-da6ba8362af3.jpeg)
+
+
+
+UPPER BODY:
+
+
+![Screenshot 2023-02-08 215902](https://user-images.githubusercontent.com/120376030/217591575-cd0a041f-744d-4a80-8580-e986c679fae7.jpg)
+
