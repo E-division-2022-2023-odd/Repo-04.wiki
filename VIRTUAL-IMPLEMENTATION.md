@@ -36,3 +36,22 @@ UPPER BODY:
 
 ![Screenshot 2023-02-08 215902](https://user-images.githubusercontent.com/120376030/217591575-cd0a041f-744d-4a80-8580-e986c679fae7.jpg)
 
+
+
+
+# MOTOR SIZING
+Total Weight acting on Servo Motor (press the nob) =600 gms.
+
+Total torque required in kg/cm = mass*r =0.6*5cm =3 kg/cm.
+
+Torque provided by MG995 Servo Motor is
+
+
+# BATTERY SIZING 
+ Maximum current drawn by MG995 Servo Motor is 0.45 Ampere.
+
+Required for 24 hours.
+
+Battery Size required is 0.45*24 =10.8 Ampere hour
+
+5 volt adapter can be used
