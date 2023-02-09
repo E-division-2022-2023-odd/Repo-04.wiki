@@ -23,31 +23,20 @@
 |9.|Buzzer|-|Sound Type Continuous Beep|1|-|
 |10.|Adapter|-|5v|1|-|
 
+## PUGH CHART
 
-<html>
-<body>
-<!--StartFragment--><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(201, 209, 217); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">PUGH chart</h1>
-
-Sl.no | Objectives | Design 1 | Design 2 | Design 3 | Design 4
--- | -- | -- | -- | -- | --
-1. | Accuracy | + | datum | ++ | -
--- | -- | -- | -- | -- | --
-2. | Easy to use | 0 | datum | ++ | 0
--- | -- | -- | -- | -- | --
-3. | Portability | + | datum | + | -
--- | -- | -- | -- | -- | --
-4. | cost | - | datum | - | --
--- | -- | -- | -- | -- | --
-5. | Size | - | datum | + | -
--- | -- | -- | -- | -- | --
-  | Total positive score | 15 | 0 | 42 | 0
--- | -- | -- | -- | -- | --
-  | Total negative score | 9 | 0 | 5 | 29
-  | Total | 6 | 0 | 37 | -29
+ SL.NO | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
+-- | -- | -- | -- | -- | -- | --
+ 1. | Safety | 9 | - | Datum | (--) | (+)
+ 2. | Ease of use | 7 | - | Datum | -- | (++)
+ 3. | Portability | 4 | (+) | Datum | -- | (+)
+ 4. | Use of standard parts | 4 | -- | Datum | (+) | -
+ 5. | Cost | 6 | - | Datum | (+) | (+)
+  | Score(+) |   | 4 | 0 | 10 | 26
+  | Score (-) |   | -30 | 0 | -20 | -4
+  | Total |   | -26 | 0 | -10 | 22
+  |   |   |   |   |   |  
 
 <!--EndFragment-->
 </body>
 </html>
-
-
-
