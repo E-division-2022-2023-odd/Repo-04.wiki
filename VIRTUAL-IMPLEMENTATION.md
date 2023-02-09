@@ -1,3 +1,5 @@
+
+
 ## CIRCUIT DIAGRAM (FULL CIRCUIT OF THE PROJECT):
 
 ![Screenshot 2023-02-08 215226](https://user-images.githubusercontent.com/120376030/217590624-587bb40b-94da-4443-b9c1-c543494409a2.png)
@@ -6,10 +8,10 @@
 
 ![Screenshot 2023-02-08 231558](https://user-images.githubusercontent.com/120376030/217610566-a003346c-9b23-4f1b-b4f3-6a7b4f4b12dd.jpg)
 
-## CIRCUIT DIAGRAM (TO RUN THE SERVO MOTOR):
+## CIRCUIT DIAGRAM (TO RUN THE DC MOTOR):
 
-![Screenshot 2023-02-08 233805](https://user-images.githubusercontent.com/120376030/217615709-d47f5729-8922-4ac4-b65a-f5d5fc64053d.jpg)
 
+![Screenshot 2023-02-09 151135](https://user-images.githubusercontent.com/120376030/217776473-c0320db0-7c0a-48e2-a9e6-d5fd669c230b.jpg)
 
 
 
