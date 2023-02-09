@@ -1,3 +1,14 @@
+## Weightage to Objectives
+
+ SL.NO | Objectives | Weights |  
+-- | -- | -- | --
+ 1. | Safety | 7 |  
+ 2. | Ease of use | 9 |  
+ 3. | Portability | 8 |  
+ 4. | Use of standard parts | 4 |  
+ 5. | Cost | 6 |  
+
+
 # Bill of Material
 |Sl.no.|Part Name|Material with which the part is made|Specifications of part|Quantity required|Fabrication Process|
 |----|----|----|----|----|----|
